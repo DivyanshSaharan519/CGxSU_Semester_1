@@ -122,3 +122,60 @@ Make it responsive and use external `style.css`.
 - [ ] I understand selectors and the box model.
 - [ ] I can make a layout with Flexbox and Grid.
 - [ ] I can make the page work on a mobile screen.
+
+
+---
+
+## Existing repository assignments — do not ignore
+
+This repository already contains **34 assignment/task Markdown files** for this subject. Complete the relevant ones after learning the matching topic. The links below point to the original class material; this guide does not replace it.
+
+- [01.selectors.md](../CSS/00.assignment/01.level_1/01.selectors.md)
+- [02.colors.md](../CSS/00.assignment/01.level_1/02.colors.md)
+- [03.box_model.md](../CSS/00.assignment/01.level_1/03.box_model.md)
+- [04.text_fonts.md](../CSS/00.assignment/01.level_1/04.text_fonts.md)
+- [05.links_&_icons.md](../CSS/00.assignment/01.level_1/05.links_%26_icons.md)
+- [README.md](../CSS/00.assignment/02.level_2/07.kidz-world/README.md)
+- [01.md](../HTML/00.assignments/01.md)
+- [02.md](../HTML/00.assignments/02.md)
+- [03.md](../HTML/00.assignments/03.md)
+- [04.md](../HTML/00.assignments/04.md)
+- [05.md](../HTML/00.assignments/05.md)
+- [06.md](../HTML/00.assignments/06.md)
+- [07.md](../HTML/00.assignments/07.md)
+- [08.md](../HTML/00.assignments/08.md)
+- [09.md](../HTML/00.assignments/09.md)
+- [10.md](../HTML/00.assignments/10.md)
+- [11.md](../HTML/00.assignments/11.md)
+- [12.md](../HTML/00.assignments/12.md)
+- [13.md](../HTML/00.assignments/13.md)
+- [14.md](../HTML/00.assignments/14.md)
+- [15.md](../HTML/00.assignments/15.md)
+- [16.md](../HTML/00.assignments/16.md)
+- [17.md](../HTML/00.assignments/17.md)
+- [18.md](../HTML/00.assignments/18.md)
+- [19.md](../HTML/00.assignments/19.md)
+- [01.Assignment.md](../HTML/02.images/01.Assignment.md)
+- [02.Assignment.md](../HTML/03.formatting_elements/02.Assignment.md)
+- [03.Assignments.md](../HTML/03.formatting_elements/03.Assignments.md)
+- [04.Assignments.md](../HTML/04.style_attribute/04.Assignments.md)
+- [05.Assignments.md](../HTML/06.HTML_linking/05.Assignments.md)
+- [06.Assignments.md](../HTML/06.table/06.Assignments.md)
+- [06.Assignments.md](../HTML/07.List/06.Assignments.md)
+- [01.md](../assignment/01.md)
+- [Assignment (1).md](../assignment/Assignment%20(1).md)
+
+## How to use the assignments
+1. First read the matching topic notes in the parent subject folder.
+2. Attempt each assignment yourself without opening its solution (where one is provided).
+3. Run the code, test normal and edge cases, and write down errors you fixed.
+4. Prepare to explain the logic line by line in the viva.
+5. Prioritise topics listed in `00.syllabus.md` and the practical instructions from your teacher. Files from another semester or advanced topics are reference-only unless confirmed in scope.
+
+## Exam readiness — final checklist
+- [ ] Read the subject `00.syllabus.md` and mark every included topic.
+- [ ] Complete all assignments matching included topics.
+- [ ] Practise every practical program from a blank file, not by copy-paste.
+- [ ] Revise output prediction, common errors and edge cases.
+- [ ] Practise short viva answers and explain your own code aloud.
+- [ ] Do one timed mock practical without notes.
