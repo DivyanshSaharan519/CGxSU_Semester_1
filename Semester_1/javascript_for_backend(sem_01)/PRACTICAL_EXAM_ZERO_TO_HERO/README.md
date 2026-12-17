@@ -144,3 +144,46 @@ async function loadUsers() {
 - [ ] I can explain Promise, async/await and fetch.
 
 **Rule:** If you cannot explain a line, revise that concept before moving on.
+
+
+---
+
+## Existing repository assignments — do not ignore
+
+This repository already contains **20 assignment/task Markdown files** for this subject. Complete the relevant ones after learning the matching topic. The links below point to the original class material; this guide does not replace it.
+
+- [Assignment.md](../sem_01/00.Introduction_to_JavaScript/Assignment.md)
+- [Assignment.md](../sem_01/01.Variables_And_Data_Types/Assignment.md)
+- [Assignment.md](../sem_01/02.Operators/Assignment.md)
+- [Assignment.md](../sem_01/03.Control_Structures_Conditionals/Assignment.md)
+- [Assignement.md](../sem_01/04.Control_Structures_Loop/Assignement.md)
+- [01. Assignment_on_functions.md](../sem_01/05.functions_and_scope/01.%20Assignment_on_functions.md)
+- [02. Assignment_on_scopes.md](../sem_01/05.functions_and_scope/02.%20Assignment_on_scopes.md)
+- [01. Assignment_on_arrays.md](../sem_01/06.array_and_objects/01.%20Assignment_on_arrays.md)
+- [02. Assignment_on_array_methods.md](../sem_01/06.array_and_objects/02.%20Assignment_on_array_methods.md)
+- [03. Assignement_on_objects.md](../sem_01/06.array_and_objects/03.%20Assignement_on_objects.md)
+- [04. Assignment_on_object_reference_type.md](../sem_01/06.array_and_objects/04.%20Assignment_on_object_reference_type.md)
+- [05. Assignment_On_Object,_References_&_Data_Handling_in_JS.md](../sem_01/06.array_and_objects/05.%20Assignment_On_Object%2C_References_%26_Data_Handling_in_JS.md)
+- [01. Assignment - Error_Handling_&_Debugging_in_JS.md](../sem_01/07.error_handling_and_debugging/01.%20Assignment%20-%20Error_Handling_%26_Debugging_in_JS.md)
+- [02.destructuring_assignment.md](../sem_01/10.major_es6_features/02.destructuring_assignment.md)
+- [01.md](../sem_02/00.assignment/01.md)
+- [02.md](../sem_02/00.assignment/02.md)
+- [03.ArrayMethods.md](../sem_02/00.assignment/03.ArrayMethods.md)
+- [04.StringMethods.md](../sem_02/00.assignment/04.StringMethods.md)
+- [05.objectMethods.md](../sem_02/00.assignment/05.objectMethods.md)
+- [06.async_concepts.md](../sem_02/00.assignment/06.async_concepts.md)
+
+## How to use the assignments
+1. First read the matching topic notes in the parent subject folder.
+2. Attempt each assignment yourself without opening its solution (where one is provided).
+3. Run the code, test normal and edge cases, and write down errors you fixed.
+4. Prepare to explain the logic line by line in the viva.
+5. Prioritise topics listed in `00.syllabus.md` and the practical instructions from your teacher. Files from another semester or advanced topics are reference-only unless confirmed in scope.
+
+## Exam readiness — final checklist
+- [ ] Read the subject `00.syllabus.md` and mark every included topic.
+- [ ] Complete all assignments matching included topics.
+- [ ] Practise every practical program from a blank file, not by copy-paste.
+- [ ] Revise output prediction, common errors and edge cases.
+- [ ] Practise short viva answers and explain your own code aloud.
+- [ ] Do one timed mock practical without notes.
