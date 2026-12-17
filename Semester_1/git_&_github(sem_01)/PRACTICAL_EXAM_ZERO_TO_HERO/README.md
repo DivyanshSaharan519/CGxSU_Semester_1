@@ -199,3 +199,13 @@ This repository already contains **20 assignment/task Markdown files** for this 
 4. **Exam scope:** use the latest faculty-confirmed scope. Repository material may contain extra, older or next-unit topics; those are labelled for scope confirmation rather than silently removed.
 
 **Recommended routine:** concept → example by hand → type and run code/commands → output questions → assignment → viva aloud. Do not only read the answers.
+
+
+## Dedicated Practical + Viva preparation
+
+- `PRACTICAL_EXAM_GUIDE.md` — hands-on programs, command/code practice and practical checklist.
+- `VIVA_QUESTION_BANK.md` — short viva questions with answers and demonstration prompts.
+- `COMPLETE_EXAM_NOTES.md` — learn concepts before attempting practicals.
+- `ASSIGNMENT_QUESTION_BANK.md` — solve the larger assignment and question set.
+
+**Recommended order:** Complete notes → practical guide (type and run every program) → assignment bank → viva bank (answer aloud without reading).
