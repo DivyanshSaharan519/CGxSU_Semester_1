@@ -138,3 +138,46 @@ Prior preparation notes identify rebase, merge-conflict resolution and cherry-pi
 - [ ] I can create and switch branches.
 - [ ] I can connect a remote and push.
 - [ ] I can clone and pull.
+
+
+---
+
+## Existing repository assignments — do not ignore
+
+This repository already contains **20 assignment/task Markdown files** for this subject. Complete the relevant ones after learning the matching topic. The links below point to the original class material; this guide does not replace it.
+
+- [Assignment.md](../00.Git/00.Git-and-Version-Control-basics/Assignment.md)
+- [Assignment.md](../00.Git/01.Git-Working-With-Remote-Repository/Assignment.md)
+- [Git-GitHub-Team-Assignment.md](../00.Git/01.Git-Working-With-Remote-Repository/Git-GitHub-Team-Assignment.md)
+- [Assignment.md](../00.Git/02.Git-Branches-Checkout-Restore-Tags/Assignment.md)
+- [Assignment.md](../00.Git/03.Git-Commit-Amend-and-Vim-Notes/Assignment.md)
+- [02. Assignments.md](../00.Git/04.Merge-Conflicts-Conflict-Resolution-GitHub%20Conflict%20Editor/02.%20Assignments.md)
+- [Assignments.md](../00.Git/05.Modify-Delete-Conflicts-Conflict-during-git-pull-Resolving-Locally/Assignments.md)
+- [Bank_App_Git_Assignment.md](../00.Git/Practice-Assignment/Bank_App_Git_Assignment.md)
+- [git_github_flipkart_app_assignment.md](../00.Git/Practice-Assignment/git_github_flipkart_app_assignment.md)
+- [RepositoryWorkflow.md](../00.Github/Assignments/RepositoryWorkflow.md)
+- [01.assignment.md](../03.basic-git-commands/Assignments/01.assignment.md)
+- [02.assignment.md](../03.basic-git-commands/Assignments/02.assignment.md)
+- [03.assignment.md](../03.basic-git-commands/Assignments/03.assignment.md)
+- [04.assignment.md](../03.basic-git-commands/Assignments/04.assignment.md)
+- [05.assignment.md](../03.basic-git-commands/Assignments/05.assignment.md)
+- [06.assignment.md](../03.basic-git-commands/Assignments/06.assignment.md)
+- [07.assignment.md](../03.basic-git-commands/Assignments/07.assignment.md)
+- [08.assignment.md](../03.basic-git-commands/Assignments/08.assignment.md)
+- [09.assignment.md](../03.basic-git-commands/Assignments/09.assignment.md)
+- [10.assignment.md](../03.basic-git-commands/Assignments/10.assignment.md)
+
+## How to use the assignments
+1. First read the matching topic notes in the parent subject folder.
+2. Attempt each assignment yourself without opening its solution (where one is provided).
+3. Run the code, test normal and edge cases, and write down errors you fixed.
+4. Prepare to explain the logic line by line in the viva.
+5. Prioritise topics listed in `00.syllabus.md` and the practical instructions from your teacher. Files from another semester or advanced topics are reference-only unless confirmed in scope.
+
+## Exam readiness — final checklist
+- [ ] Read the subject `00.syllabus.md` and mark every included topic.
+- [ ] Complete all assignments matching included topics.
+- [ ] Practise every practical program from a blank file, not by copy-paste.
+- [ ] Revise output prediction, common errors and edge cases.
+- [ ] Practise short viva answers and explain your own code aloud.
+- [ ] Do one timed mock practical without notes.
