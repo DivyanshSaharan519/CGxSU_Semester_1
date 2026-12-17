@@ -189,3 +189,13 @@ This repository already contains **20 assignment/task Markdown files** for this 
 - [ ] Revise output prediction, common errors and edge cases.
 - [ ] Practise short viva answers and explain your own code aloud.
 - [ ] Do one timed mock practical without notes.
+
+
+## IMPORTANT: Study these actual preparation files
+
+1. **Complete notes:** open `COMPLETE_EXAM_NOTES.md` for topic explanations, syntax, examples, revision and exam-style questions.
+2. **Question/program bank:** open `ASSIGNMENT_QUESTION_BANK.md` and solve the questions and practical tasks. For JavaScript, this is the consolidated original assignment question bank; for the other subjects, it is the subject-specific practical question bank.
+3. **Original class assignments:** also complete the source assignment sheets in the parent subject folder. The question bank is a preparation aid and does not replace faculty-issued assignment instructions.
+4. **Exam scope:** use the latest faculty-confirmed scope. Repository material may contain extra, older or next-unit topics; those are labelled for scope confirmation rather than silently removed.
+
+**Recommended routine:** concept → example by hand → type and run code/commands → output questions → assignment → viva aloud. Do not only read the answers.
