@@ -137,3 +137,54 @@ print("The student age is " + str(age))
 - [ ] I can trace nested-loop output.
 - [ ] I can write and call a function.
 - [ ] I can explain each line of my practical code.
+
+
+---
+
+## Existing repository assignments — do not ignore
+
+This repository already contains **28 assignment/task Markdown files** for this subject. Complete the relevant ones after learning the matching topic. The links below point to the original class material; this guide does not replace it.
+
+- [01.Python_If_Else_30_Problem_Solving.md](../00.Problem_Solving_Assignments/01.Python_If_Else_30_Problem_Solving.md)
+- [02.Nested_For_Loop_Assignment.md](../00.Problem_Solving_Assignments/02.Nested_For_Loop_Assignment.md)
+- [03.For_Loops_Strings_Conditional_Statements_Problem_Solving.md](../00.Problem_Solving_Assignments/03.For_Loops_Strings_Conditional_Statements_Problem_Solving.md)
+- [04.nested_for_loop.md](../00.Problem_Solving_Assignments/04.nested_for_loop.md)
+- [05.python_string_loop_practice1.md](../00.Problem_Solving_Assignments/05.python_string_loop_practice1.md)
+- [06.python_string_loop_practice2.md](../00.Problem_Solving_Assignments/06.python_string_loop_practice2.md)
+- [Assignment.md](../01.Introduction_to_Python/Assignment.md)
+- [Assignment.md](../02.Variables/Assignment.md)
+- [Assignment.md](../03.Data_Types_and_Type_Casting/Assignment.md)
+- [Assignment.md](../04.Arithmetic_Operators/Assignment.md)
+- [Assignment.md](../05.Python_String_Operations/Assignment.md)
+- [Assignment.md](../06.boolean_and_logical_expressions/Assignment.md)
+- [Assignment.md](../07.input_and_output/Assignment.md)
+- [Assignment.md](../08.conditional_statements/Assignment.md)
+- [Assignment.md](../10.For_Loop/Assignment.md)
+- [Assignment.md](../12.Match_Case/Assignment.md)
+- [Practice.md](../12.Match_Case/Practice.md)
+- [Assignment.md](../13.Break_Continue_Pass_For_Else/Assignment.md)
+- [Practice.md](../13.Break_Continue_Pass_For_Else/Practice.md)
+- [Assignment.md](../14.Input_Validation/Assignment.md)
+- [Assignment.md](../17.Recursion/Assignment.md)
+- [Assignment2.md](../17.Recursion/Assignment2.md)
+- [Assignnment3.md](../17.Recursion/Assignnment3.md)
+- [Assignment.md](../18.Lambda_Functions/Assignment.md)
+- [Assignment.md](../20.Lists/Assignment.md)
+- [Assignment.md](../21.Tuple/Assignment.md)
+- [Assignment.md](../22.Set/Assignment.md)
+- [Assignment.md.md](../23.Dictionary/Assignment.md.md)
+
+## How to use the assignments
+1. First read the matching topic notes in the parent subject folder.
+2. Attempt each assignment yourself without opening its solution (where one is provided).
+3. Run the code, test normal and edge cases, and write down errors you fixed.
+4. Prepare to explain the logic line by line in the viva.
+5. Prioritise topics listed in `00.syllabus.md` and the practical instructions from your teacher. Files from another semester or advanced topics are reference-only unless confirmed in scope.
+
+## Exam readiness — final checklist
+- [ ] Read the subject `00.syllabus.md` and mark every included topic.
+- [ ] Complete all assignments matching included topics.
+- [ ] Practise every practical program from a blank file, not by copy-paste.
+- [ ] Revise output prediction, common errors and edge cases.
+- [ ] Practise short viva answers and explain your own code aloud.
+- [ ] Do one timed mock practical without notes.
