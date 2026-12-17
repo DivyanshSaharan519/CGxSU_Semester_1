@@ -1,3 +1,11 @@
+# START HERE — Complete Preparation Pack
+
+**Read this first:** [COMPLETE_EXAM_NOTES.md](./COMPLETE_EXAM_NOTES.md). This contains the detailed subject preparation notes, including definitions, explanations, examples, question banks, output-tracing questions, programming/command practice and a model paper where provided.
+
+**Preparation order:** 1) Study the complete notes unit by unit. 2) Write every listed program/command yourself. 3) Solve the question bank and model paper without looking at answers. 4) Complete the original assignments listed below. 5) Revise viva questions and the checklist.
+
+---
+
 # JavaScript Practical Exam — Zero to Hero
 
 **Exam focus:** JavaScript & Asynchronous Programming  
